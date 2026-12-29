@@ -5,8 +5,28 @@
 <title>PureNest Deep Cleaning – Home, Villa &amp; Bathroom Cleaning in Bangalore</title>
 <link rel="icon" type="image/png" sizes="384x384" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
-<meta name="claude:search" content="Website of PureNest Deep Cleaning, a cleaning service in Bangalore. Shows price lists for bathroom, kitchen, home, villa, sofa, carpet and mattress cleaning, and lets visitors book by sending details on WhatsApp. Clean teal and white mobile-friendly design, like a home cleaning service landing page.">
+<meta name="description" content="Book professional home, villa, bathroom, kitchen, sofa, carpet and mattress deep cleaning in Bangalore. Clear prices, trained cleaning team and easy WhatsApp booking with PureNest Deep Cleaning.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.purenestdeepcleaning.in/">
+<meta name="theme-color" content="#f5fbfa">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PureNest Deep Cleaning | Home & Bathroom Cleaning in Bangalore">
+<meta property="og:description" content="Professional deep cleaning for homes, villas, bathrooms, kitchens, sofas and carpets in Bangalore. View prices and book on WhatsApp.">
+<meta property="og:url" content="https://www.purenestdeepcleaning.in/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CleaningService",
+  "name": "PureNest Deep Cleaning",
+  "url": "https://www.purenestdeepcleaning.in/",
+  "telephone": "+919678410694",
+  "description": "Home, villa, bathroom, kitchen, sofa, carpet and mattress deep cleaning services in Bangalore.",
+  "areaServed": {"@type": "City", "name": "Bengaluru"},
+  "priceRange": "₹800–₹19000",
+  "sameAs": ["https://wa.me/919678410694"]
+}
+</script>
 <style>
 :root{--bg:#f5fbfa;--card:#fff;--text:#10292b;--muted:#4f6b6e;--accent:#0b8a82;--accent2:#e8f6f4;--accent-t:#fff;--line:#d3e8e5;--wa:#1faa59;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1819;--card:#132528;--text:#e6f3f2;--muted:#9bb9b7;--accent:#3fd0c4;--accent2:#173236;--accent-t:#06211f;--line:#244247;color-scheme:dark}}
@@ -77,7 +97,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:36px 0 28px}
 <div class="steps">
 <div class="st"><i>1</i><b>Choose a service</b><span>Pick from the price list</span></div>
 <div class="st"><i>2</i><b>Send your details</b><span>Fill the form, it opens WhatsApp</span></div>
-<div class="st"><i>3</i><b>Pay a small advance</b><span>This confirms your slot</span></div>
+<div class="st"><i>3</i><b>Confirm your slot</b><span>Our team replies on WhatsApp</span></div>
 <div class="st"><i>4</i><b>We clean</b><span>Our team arrives and gets to work</span></div>
 </div>
 
@@ -97,7 +117,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:36px 0 28px}
 <h2 style="margin-top:0">Almost done, <span id="nm"></span>!</h2>
 <p>Tap the button to send your booking request to us on WhatsApp.</p>
 <a class="btn wa" id="wal" target="_blank" rel="noopener" href="#">Send on WhatsApp</a>
-<p class="note">Our team will reply to confirm your slot and share payment details for the advance.</p>
+<p class="note">Our team will contact you on WhatsApp to confirm your booking and service details.</p>
 </div>
 
 <footer>© PureNest Deep Cleaning · Bangalore<br>Call or WhatsApp: <a href="tel:+919678410694" style="color:inherit">96784 10694</a></footer>
@@ -124,8 +144,6 @@ var D={
 ["Sofa Shampooing",[["Fabric sofa, per seat (min. 5 seats)",1000],["Leather sofa, per seat (min. 5 seats)",1500],["Cushion, each",50]]],
 ["Carpet Shampooing",[["Small carpet",900],["Medium carpet",1200],["Large carpet",1600]]]
 ]};
-var ADV=0.06;
-function adv(p){return Math.ceil(p*ADV/10)*10}
 function inr(n){return '₹'+n.toLocaleString('en-IN')}
 var tabs=document.getElementById('tabs'),list=document.getElementById('list'),svc=document.getElementById('svc'),sum=document.getElementById('sum');
 var names=Object.keys(D);
@@ -158,24 +176,20 @@ function upd(){
  var o=svc.options[svc.selectedIndex];if(!o){return}
  var p=+o.dataset.p;
  sum.style.display='block';
- sum.innerHTML='Price: <b>'+inr(p)+'</b> · Advance to confirm booking: <b>'+inr(adv(p))+'</b>';
+ sum.innerHTML='Service price: <b>'+inr(p)+'</b>';
 }
 svc.addEventListener('change',upd);upd();show(names[0]);
-try{document.querySelector('[name=d]').min=new Date().toISOString().slice(0,10)}catch(e){}
+try{var now=new Date();document.querySelector('[name=d]').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')}catch(e){}
 document.getElementById('f').addEventListener('submit',function(e){
  e.preventDefault();
  var f=e.target,o=svc.options[svc.selectedIndex],p=+o.dataset.p;
  var msg='Hello PureNest Deep Cleaning, I would like to book.\n'+
-  'Service: '+svc.value+'\nPrice: '+inr(p)+'\nAdvance: '+inr(adv(p))+'\n'+
-  'Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;
+  'Service: '+svc.value+'\nPrice: '+inr(p)+''Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;
  document.getElementById('nm').textContent=f.n.value;
  document.getElementById('wal').href='https://wa.me/919678410694?text='+encodeURIComponent(msg);
  f.style.display='none';
  var ok=document.getElementById('ok');ok.style.display='block';ok.scrollIntoView({behavior:'smooth'});
 });
 </script>
- <a href="https://razorpay.me/@nojmulhussainlaskar" target="_blank" rel="noopener"
-style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#1464f0;color:#fff;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:bold">
-Pay Advance</a>
 </body>
 </html>
