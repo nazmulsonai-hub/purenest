@@ -184,7 +184,8 @@ document.getElementById('f').addEventListener('submit',function(e){
  e.preventDefault();
  var f=e.target,o=svc.options[svc.selectedIndex],p=+o.dataset.p;
  var msg='Hello PureNest Deep Cleaning, I would like to book.\n'+
-  'Service: '+svc.value+'\nPrice: '+inr(p)+''Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;
+  'Service: '+svc.value+'\nPrice: '+inr(p)+'\n'+
+  'Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;
  document.getElementById('nm').textContent=f.n.value;
  document.getElementById('wal').href='https://wa.me/919678410694?text='+encodeURIComponent(msg);
  f.style.display='none';
