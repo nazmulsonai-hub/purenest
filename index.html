@@ -16,6 +16,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CleaningService","name":"PureNest Deep Cleaning","url":"https://www.purenestdeepcleaning.in/","telephone":"+919678410694","description":"Home, villa, bathroom, kitchen, sofa, carpet and mattress deep cleaning services in Bangalore.","areaServed":{"@type":"City","name":"Bengaluru"},"priceRange":"₹800–₹19000","sameAs":["https://wa.me/919678410694"]}
+
+document.querySelectorAll('.ba-range').forEach(function(slider){
+  function updateCompare(){
+    slider.parentElement.style.setProperty('--split', slider.value + '%');
+  }
+  slider.addEventListener('input', updateCompare);
+  updateCompare();
+});
+
 </script>
 <style>
 :root{--bg:#f5fbfa;--card:#fff;--text:#10292b;--muted:#4f6b6e;--accent:#0b8a82;--accent2:#e8f6f4;--accent-t:#fff;--line:#d3e8e5;--wa:#1faa59;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -36,6 +45,32 @@ form{background:var(--card);border:1px solid var(--line);border-radius:16px;padd
 .need-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.need-card{background:var(--accent2);border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}.need-card .need-icon{font-size:28px;display:block;margin-bottom:5px}.need-card b{font-size:13px;line-height:1.3;display:block}
 @media(min-width:620px){.ba-grid{grid-template-columns:1fr 1fr}.ba-side{height:210px}.equipment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.equipment-card img{height:160px}}
 @media(max-width:360px){.ba-side{height:125px}.ba-card h3{font-size:15px}.need-grid{gap:6px}.need-card{padding:11px 5px}}
+
+/* Clear, mobile-first before/after comparison gallery */
+.visual-section{margin:34px 0 28px}
+.visual-section .ba-heading{text-align:center;margin:0 auto 18px;max-width:100%}
+.visual-section .ba-heading h2{font-size:clamp(21px,5.8vw,28px);line-height:1.2;letter-spacing:-.35px;margin:0 0 8px;white-space:normal}
+.visual-section .ba-heading h2 span{color:#16c8b2}
+.visual-section .ba-heading p{font-size:15px;line-height:1.45;margin:0;color:var(--muted)}
+.visual-section .ba-heading:after{content:"";display:block;width:88px;height:3px;background:#16c8b2;border-radius:5px;margin:13px auto 0}
+.ba-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ba-card{background:var(--card);border:1px solid var(--line);border-radius:17px;overflow:hidden;min-width:0;box-shadow:0 5px 18px rgba(0,0,0,.10)}
+.ba-compare{position:relative;isolation:isolate;height:clamp(145px,43vw,220px);overflow:hidden;background:#dce8e6;--split:50%}
+.ba-compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ba-compare .ba-after{clip-path:inset(0 0 0 var(--split));}
+.ba-compare:after{content:"";position:absolute;z-index:2;top:0;bottom:0;left:var(--split);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 8px #0008;pointer-events:none}
+.ba-label{position:absolute;z-index:3;top:10px;padding:5px 9px;border-radius:8px;color:#fff;font-size:11px;font-weight:800;letter-spacing:.35px;box-shadow:0 2px 7px #0005}
+.before-label{left:9px;background:#142e30}
+.after-label{right:9px;background:#078b4d}
+.ba-handle{position:absolute;z-index:4;top:50%;left:var(--split);transform:translate(-50%,-50%);width:36px;height:36px;border:2px solid #fff;border-radius:50%;background:#fff;color:#10292b;display:grid;place-items:center;font-size:20px;font-weight:800;box-shadow:0 2px 9px #0005;pointer-events:none}
+.ba-range{position:absolute;z-index:5;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba-caption{display:flex;align-items:center;gap:9px;padding:10px 11px;background:#10292b;color:#f3fffd;min-height:65px}
+.ba-icon{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;background:#08bca9;color:#fff;font-size:20px;font-weight:800}
+.ba-card h3{font-size:clamp(12px,3.5vw,15px);line-height:1.3;margin:0;flex:1;overflow-wrap:anywhere}
+.gallery-note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.5}
+@media(min-width:620px){.ba-grid{gap:16px}.ba-compare{height:230px}.ba-caption{padding:13px}.ba-card h3{font-size:16px}}
+@media(max-width:360px){.ba-grid{gap:8px}.ba-compare{height:132px}.ba-caption{gap:7px;padding:8px}.ba-icon{width:32px;height:32px;flex-basis:32px;font-size:17px}.ba-card h3{font-size:12px}}
+
 </style>
 </head>
 <body>
@@ -46,13 +81,13 @@ form{background:var(--card);border:1px solid var(--line);border-radius:16px;padd
 <h2 id="prices">Services &amp; Prices</h2><p class="sub">Pick a category, then tap Book next to what you need.</p><div class="tabs" id="tabs"></div><div id="list"></div><p class="note" style="margin-top:12px">Prices are in ₹. Final price may change after inspection for very large or heavily soiled spaces.</p>
 <section aria-labelledby="service-areas"><h2 id="service-areas">Cleaning Service Areas in Bengaluru</h2><p class="sub">PureNest Deep Cleaning serves customers in selected Bengaluru areas. Check availability for your PIN code before booking.</p><p class="note">Service area PIN codes: 560037, 560087, 560035, 560103, 560017, 560034, 560095, 560102, 560038 and 560099.</p></section>
 <section class="visual-section" aria-labelledby="difference-title">
-<div class="ba-heading"><h2 id="difference-title">✨ See the <span>Difference</span> Yourself ✨</h2><p>A closer look at the areas our deep-cleaning team can refresh.</p></div>
+<div class="ba-heading"><h2 id="difference-title">See the <span>Difference</span> Yourself</h2><p>Move the slider to compare each cleaning area.</p></div>
 <div class="ba-grid">
-<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Floor before professional cleaning" loading="lazy"><figcaption>Before</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean bright floor after cleaning" loading="lazy"><figcaption>After</figcaption></figure></div><div class="ba-caption"><span class="ba-icon">▦</span><h3>Floor Scrubbing Machine</h3><span class="ba-arrow">›</span></div></article>
-<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Bathroom before deep cleaning" loading="lazy"><figcaption>Before</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean bathroom after deep cleaning" loading="lazy"><figcaption>After</figcaption></figure></div><div class="ba-caption"><span class="ba-icon">♜</span><h3>Bathroom Deep Cleaning</h3><span class="ba-arrow">›</span></div></article>
-<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4107112/pexels-photo-4107112.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Sofa before upholstery cleaning" loading="lazy"><figcaption>Before</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Fresh clean sofa after upholstery cleaning" loading="lazy"><figcaption>After</figcaption></figure></div><div class="ba-caption"><span class="ba-icon">▱</span><h3>Sofa &amp; Upholstery Cleaning</h3><span class="ba-arrow">›</span></div></article>
-<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4239146/pexels-photo-4239146.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Glass and window before cleaning" loading="lazy"><figcaption>Before</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean bright glass and office after cleaning" loading="lazy"><figcaption>After</figcaption></figure></div><div class="ba-caption"><span class="ba-icon">▤</span><h3>Glass &amp; Window Cleaning</h3><span class="ba-arrow">›</span></div></article>
-</div><p class="gallery-note">Illustrative cleaning photos, not customer job records. Actual results depend on surface condition and cleaning requirements.</p></section>
+<article class="ba-card"><div class="ba-compare"><img class="ba-before" src="https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Floor before cleaning" loading="lazy"><img class="ba-after" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean floor after cleaning" loading="lazy"><span class="ba-label before-label">BEFORE</span><span class="ba-label after-label">AFTER</span><span class="ba-handle" aria-hidden="true">↔</span><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare floor before and after"></div><div class="ba-caption"><span class="ba-icon">▦</span><h3>Floor &amp; Tile Cleaning</h3></div></article>
+<article class="ba-card"><div class="ba-compare"><img class="ba-before" src="https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Bathroom before cleaning" loading="lazy"><img class="ba-after" src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean bathroom after cleaning" loading="lazy"><span class="ba-label before-label">BEFORE</span><span class="ba-label after-label">AFTER</span><span class="ba-handle" aria-hidden="true">↔</span><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare bathroom before and after"></div><div class="ba-caption"><span class="ba-icon">♜</span><h3>Bathroom Deep Cleaning</h3></div></article>
+<article class="ba-card"><div class="ba-compare"><img class="ba-before" src="https://images.pexels.com/photos/4107112/pexels-photo-4107112.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Sofa before cleaning" loading="lazy"><img class="ba-after" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean sofa after upholstery cleaning" loading="lazy"><span class="ba-label before-label">BEFORE</span><span class="ba-label after-label">AFTER</span><span class="ba-handle" aria-hidden="true">↔</span><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare sofa before and after"></div><div class="ba-caption"><span class="ba-icon">▱</span><h3>Sofa &amp; Upholstery Cleaning</h3></div></article>
+<article class="ba-card"><div class="ba-compare"><img class="ba-before" src="https://images.pexels.com/photos/4239146/pexels-photo-4239146.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Window before cleaning" loading="lazy"><img class="ba-after" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean window after cleaning" loading="lazy"><span class="ba-label before-label">BEFORE</span><span class="ba-label after-label">AFTER</span><span class="ba-handle" aria-hidden="true">↔</span><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare window before and after"></div><div class="ba-caption"><span class="ba-icon">▤</span><h3>Glass &amp; Window Cleaning</h3></div></article>
+</div><p class="gallery-note">Illustrative photos for service presentation. For verified customer before-and-after results, use original photos from completed jobs.</p></section>
 <section class="visual-section" aria-labelledby="equipment-title"><h2 id="equipment-title">Our Cleaning Equipment</h2><p class="sub">Professional tools and cleaning supplies selected for different surfaces.</p><div class="equipment-grid">
 <article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Professional floor cleaning machine"><b>Floor scrubbing machine</b></article>
 <article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Wet cleaning equipment"><b>Wet &amp; dry cleaning tools</b></article>
