@@ -15,249 +15,66 @@
 <meta property="og:url" content="https://www.purenestdeepcleaning.in/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CleaningService",
-  "name": "PureNest Deep Cleaning",
-  "url": "https://www.purenestdeepcleaning.in/",
-  "telephone": "+919678410694",
-  "description": "Home, villa, bathroom, kitchen, sofa, carpet and mattress deep cleaning services in Bangalore.",
-  "areaServed": {"@type": "City", "name": "Bengaluru"},
-  "priceRange": "₹800–₹19000",
-  "sameAs": ["https://wa.me/919678410694"]
-}
+{"@context":"https://schema.org","@type":"CleaningService","name":"PureNest Deep Cleaning","url":"https://www.purenestdeepcleaning.in/","telephone":"+919678410694","description":"Home, villa, bathroom, kitchen, sofa, carpet and mattress deep cleaning services in Bangalore.","areaServed":{"@type":"City","name":"Bengaluru"},"priceRange":"₹800–₹19000","sameAs":["https://wa.me/919678410694"]}
 </script>
 <style>
 :root{--bg:#f5fbfa;--card:#fff;--text:#10292b;--muted:#4f6b6e;--accent:#0b8a82;--accent2:#e8f6f4;--accent-t:#fff;--line:#d3e8e5;--wa:#1faa59;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1819;--card:#132528;--text:#e6f3f2;--muted:#9bb9b7;--accent:#3fd0c4;--accent2:#173236;--accent-t:#06211f;--line:#244247;color-scheme:dark}}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1819;--card:#132528;--text:#e6f3f2;--muted:#9bb9b7;--accent:#3fd0c4;--accent2:#173236;--accent-t:#06211f;--line:#244247;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0b1819;--card:#132528;--text:#e6f3f2;--muted:#9bb9b7;--accent:#3fd0c4;--accent2:#173236;--accent-t:#06211f;--line:#244247;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
-.w{max-width:760px;margin:0 auto;padding:0 18px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
-nav .w{display:flex;justify-content:space-between;align-items:center;height:56px}
-nav b{font-size:17px}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-t);border:0;border-radius:12px;padding:12px 22px;font-size:16px;font-weight:700;text-decoration:none;font-family:inherit;cursor:pointer}
-.btn.wa{background:var(--wa);color:#fff}
-.btn.s{padding:8px 14px;font-size:14px;border-radius:10px}
-.hero{padding:44px 0 26px;text-align:center}
-.hero h1{font-size:32px;line-height:1.2;margin:0 0 10px}
-.hero p{color:var(--muted);margin:0 auto 22px;max-width:520px}
-.hero .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:22px}
-.pills span{background:var(--accent2);border-radius:99px;padding:6px 14px;font-size:14px}
-h2{font-size:24px;margin:40px 0 6px}
-.sub{color:var(--muted);margin:0 0 16px}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
-.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:9px 18px;font:inherit;font-size:15px;cursor:pointer}
-.tab.on{background:var(--accent);color:var(--accent-t);border-color:var(--accent);font-weight:700}
-.grp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:14px}
-.grp h3{margin:0 0 6px;font-size:17px}
-.it{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
-.it:first-of-type{border-top:0}
-.it .n{flex:1;font-size:15px}
-.it .p{font-weight:700;white-space:nowrap}
-.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
-.st i{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-t);font-weight:700;margin-bottom:6px}
-.st b{display:block}.st span{color:var(--muted);font-size:14px}
-form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:12px}
-label{font-size:14px;color:var(--muted);display:grid;gap:4px}
-input,select,textarea{font:inherit;font-size:16px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);width:100%}
-.sum{background:var(--accent2);border-radius:12px;padding:12px 14px;font-size:15px;display:none}
-.sum b{color:var(--accent)}
-#ok{display:none;background:var(--card);border:2px solid var(--accent);border-radius:16px;padding:20px;text-align:center}
-.note{font-size:13px;color:var(--muted)}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:36px 0 28px}
-.video-wrap{margin:28px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;overflow:hidden}.video-wrap video{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:12px;background:#000}.video-wrap .btn{margin-top:12px}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--wa);color:#fff;border-radius:99px;padding:13px 20px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:6}
-
-/* PureNest visual service gallery */
-.visual-section{margin:34px 0 28px}
-.visual-section h2{margin:0 0 7px;font-size:26px;letter-spacing:-.5px}
-.visual-section .sub{margin-bottom:18px}
-.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.ba-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0}
-.ba-photos{display:grid;grid-template-columns:1fr 1fr;position:relative;min-height:142px}
-.ba-photos figure{margin:0;position:relative;height:155px;overflow:hidden;background:var(--accent2)}
-.ba-photos img{width:100%;height:100%;object-fit:cover;display:block}
-.ba-photos figcaption{position:absolute;top:9px;left:8px;background:rgba(15,28,28,.72);color:#fff;border:1px solid rgba(255,255,255,.65);border-radius:7px;padding:3px 8px;font-size:12px}
-.ba-photos:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;box-shadow:0 0 5px #0005}
-.ba-card h3{font-size:15px;margin:10px 12px 12px}
-.equipment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.equipment-card{background:var(--card);border:1px solid var(--line);border-radius:15px;overflow:hidden}
-.equipment-card img{display:block;width:100%;height:142px;object-fit:cover;background:var(--accent2)}
-.equipment-card b{display:block;padding:10px 12px 12px;font-size:14px}
-.need-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.need-card{background:var(--accent2);border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
-.need-card .need-icon{font-size:28px;display:block;margin-bottom:5px}
-.need-card b{font-size:13px;line-height:1.3;display:block}
-.before-after-poster{width:100%;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#071d1d;box-shadow:0 12px 30px rgba(0,0,0,.16)}.before-after-poster img{display:block;width:100%;height:auto}.gallery-note{font-size:12px;color:var(--muted);margin-top:10px}
-@media(min-width:620px){.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.equipment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ba-photos figure{height:165px}.equipment-card img{height:160px}}
-@media(max-width:360px){.gallery-grid{gap:8px}.ba-photos figure{height:118px}.ba-card h3{font-size:13px}.need-grid{gap:6px}.need-card{padding:11px 5px}}
-
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}.w{max-width:760px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}nav .w{display:flex;justify-content:space-between;align-items:center;height:56px}nav b{font-size:17px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-t);border:0;border-radius:12px;padding:12px 22px;font-size:16px;font-weight:700;text-decoration:none;font-family:inherit;cursor:pointer}.btn.wa{background:var(--wa);color:#fff}.btn.s{padding:8px 14px;font-size:14px;border-radius:10px}
+.hero{padding:44px 0 26px;text-align:center}.hero h1{font-size:32px;line-height:1.2;margin:0 0 10px}.hero p{color:var(--muted);margin:0 auto 22px;max-width:520px}.hero .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:22px}.pills span{background:var(--accent2);border-radius:99px;padding:6px 14px;font-size:14px}
+h2{font-size:24px;margin:40px 0 6px}.sub{color:var(--muted);margin:0 0 16px}.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:9px 18px;font:inherit;font-size:15px;cursor:pointer}.tab.on{background:var(--accent);color:var(--accent-t);border-color:var(--accent);font-weight:700}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:14px}.grp h3{margin:0 0 6px;font-size:17px}.it{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.it:first-of-type{border-top:0}.it .n{flex:1;font-size:15px}.it .p{font-weight:700;white-space:nowrap}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px}.st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.st i{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-t);font-weight:700;margin-bottom:6px}.st b{display:block}.st span{color:var(--muted);font-size:14px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:12px}label{font-size:14px;color:var(--muted);display:grid;gap:4px}input,select,textarea{font:inherit;font-size:16px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);width:100%}.sum{background:var(--accent2);border-radius:12px;padding:12px 14px;font-size:15px;display:none}.sum b{color:var(--accent)}#ok{display:none;background:var(--card);border:2px solid var(--accent);border-radius:16px;padding:20px;text-align:center}.note{font-size:13px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:13px;padding:36px 0 28px}
+.video-wrap{margin:28px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;overflow:hidden}.video-wrap video{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:12px;background:#000}.video-wrap .btn{margin-top:12px}.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--wa);color:#fff;border-radius:99px;padding:13px 20px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:6}
+.visual-section{margin:34px 0 28px}.visual-section h2{margin:0 0 7px;font-size:26px;letter-spacing:-.5px}.visual-section .sub{margin-bottom:18px}
+.ba-grid{display:grid;grid-template-columns:1fr;gap:18px}.ba-card{background:var(--card);border:1px solid var(--line);border-radius:17px;overflow:hidden;min-width:0;box-shadow:0 5px 18px rgba(0,0,0,.10)}.ba-pair{display:grid;grid-template-columns:1fr 1fr;position:relative}.ba-side{position:relative;margin:0;min-width:0;height:205px;background:#dce8e6;overflow:hidden}.ba-side img{display:block;width:100%;height:100%;object-fit:cover}.ba-side figcaption{position:absolute;top:10px;left:10px;padding:5px 11px;border-radius:8px;background:#142e30;color:#fff;font-size:13px;font-weight:800;letter-spacing:.3px;box-shadow:0 2px 7px #0005}.ba-side.after figcaption{left:auto;right:10px;background:#078b4d}.ba-pair:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 8px #0008;pointer-events:none}.ba-card h3{font-size:17px;margin:11px 14px 13px}.gallery-note{font-size:12px;color:var(--muted);margin-top:12px}
+.equipment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.equipment-card{background:var(--card);border:1px solid var(--line);border-radius:15px;overflow:hidden}.equipment-card img{display:block;width:100%;height:142px;object-fit:cover;background:var(--accent2)}.equipment-card b{display:block;padding:10px 12px 12px;font-size:14px}
+.need-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.need-card{background:var(--accent2);border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}.need-card .need-icon{font-size:28px;display:block;margin-bottom:5px}.need-card b{font-size:13px;line-height:1.3;display:block}
+@media(min-width:620px){.ba-grid{grid-template-columns:1fr 1fr}.ba-side{height:190px}.equipment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.equipment-card img{height:160px}}
+@media(max-width:360px){.ba-side{height:145px}.ba-card h3{font-size:15px}.need-grid{gap:6px}.need-card{padding:11px 5px}}
 </style>
 </head>
 <body>
 <nav><div class="w"><b style="display:flex;align-items:center;gap:8px"><img src="/favicon.png" alt="PureNest logo" width="46" height="46" style="border-radius:50%">PureNest Deep Cleaning</b><a class="btn s" href="#book">Book Now</a></div></nav>
 <div class="w">
-
-<section class="hero">
-<h1>Home, Bathroom &amp; Deep Cleaning Services in Bengaluru</h1>
-<p>Book professional home, bathroom, kitchen, villa, sofa, carpet and mattress deep cleaning in Bengaluru. View clear prices and request a booking on WhatsApp.</p>
-<div class="row">
-<a class="btn" href="#book">Book a Cleaning</a>
-<a class="btn wa" href="https://wa.me/919678410694" target="_blank" rel="noopener">WhatsApp Us</a>
-</div>
-<div class="pills"><span>🚿 Bathroom</span><span>🍳 Kitchen</span><span>🏠 Home</span><span>🏡 Villa</span><span>🛋️ Sofa &amp; Carpet</span></div>
-</section>
-
-<section class="video-wrap" aria-labelledby="carpet-video-title">
-<h2 id="carpet-video-title" style="margin:4px 0 6px">Professional Carpet Deep Cleaning in Bengaluru</h2>
-<p class="sub">Watch our carpet cleaning service in action. Contact PureNest to book your cleaning.</p>
-<video controls playsinline preload="metadata">
-<source src="https://res.cloudinary.com/uqxtzlkn/video/upload/purenest_carpet_reel_english.mp4" type="video/mp4">
-Your browser does not support the video.
-</video>
-<a class="btn wa" href="https://wa.me/919678410694?text=Hello%20PureNest%2C%20I%20want%20to%20book%20carpet%20cleaning." target="_blank" rel="noopener">Book Carpet Cleaning on WhatsApp</a>
-</section>
-
-<h2 id="prices">Services &amp; Prices</h2>
-<p class="sub">Pick a category, then tap Book next to what you need.</p>
-<div class="tabs" id="tabs"></div>
-<div id="list"></div>
-<p class="note" style="margin-top:12px">Prices are in ₹. Final price may change after inspection for very large or heavily soiled spaces.</p>
-
-<section aria-labelledby="service-areas"><h2 id="service-areas">Cleaning Service Areas in Bengaluru</h2><p class="sub">PureNest Deep Cleaning serves customers in selected Bengaluru areas. Check availability for your PIN code before booking.</p><p class="note">Service area PIN codes: 560037, 560087, 560035, 560103, 560017, 560034, 560095, 560102, 560038 and 560099.</p></section>\n\n
-<section class="visual-section" aria-labelledby="difference-title">
-<h2 id="difference-title">See the Difference Yourself</h2>
-<p class="sub">A closer look at the areas our deep-cleaning team can refresh.</p>
-<div class="before-after-poster"><img src="/before-after-gallery.svg" alt="PureNest before and after cleaning comparisons for floors, bathrooms, sofas and windows" loading="lazy"></div>
-<p class="gallery-note">Illustrative service photos. Actual results depend on surface condition and cleaning requirements.</p>
-</section>
-
-<section class="visual-section" aria-labelledby="equipment-title">
-<h2 id="equipment-title">Our Cleaning Equipment</h2>
-<p class="sub">Professional tools and cleaning supplies selected for different surfaces.</p>
-<div class="equipment-grid">
-<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Professional floor cleaning machine"><b>Floor scrubbing machine</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Wet cleaning equipment"><b>Wet &amp; dry cleaning tools</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Hand scrubbing brush"><b>Hand scrubbers &amp; brushes</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=80" alt="Vacuum cleaning equipment"><b>Vacuum cleaner</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=700&q=80" alt="Microfiber cleaning cloths"><b>Microfibre cloths</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=80" alt="Cleaning solutions and supplies"><b>Cleaning solutions</b></article>
-</div>
-</section>
-
-<section class="visual-section" aria-labelledby="need-title">
-<h2 id="need-title">What We Will Need From You</h2>
-<p class="sub">A few basic things at the property help our team get started smoothly.</p>
-<div class="need-grid">
-<div class="need-card"><span class="need-icon" aria-hidden="true">🪣</span><b>Bucket &amp; water</b></div>
-<div class="need-card"><span class="need-icon" aria-hidden="true">🔌</span><b>Power point</b></div>
-<div class="need-card"><span class="need-icon" aria-hidden="true">🪜</span><b>Ladder or stool</b></div>
-</div>
-</section>
-
-<h2>How It Works</h2>
-<div class="steps">
-<div class="st"><i>1</i><b>Choose a service</b><span>Pick from the price list</span></div>
-<div class="st"><i>2</i><b>Send your details</b><span>Fill the form, it opens WhatsApp</span></div>
-<div class="st"><i>3</i><b>Confirm your slot</b><span>Our team replies on WhatsApp</span></div>
-<div class="st"><i>4</i><b>We clean</b><span>Our team arrives and gets to work</span></div>
-</div>
-
-<h2 id="book">Book Your Cleaning</h2>
-<p class="sub">Fill this in, then send it to us on WhatsApp. We will confirm your slot.</p>
-<form id="f">
-<label>Service<select name="s" id="svc" required></select></label>
-<div class="sum" id="sum"></div>
-<label>Your name<input name="n" required autocomplete="name"></label>
-<label>Phone number<input name="p" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit number" autocomplete="tel"></label>
-<label>Full address with area<textarea name="a" rows="2" required></textarea></label>
-<label>Preferred date<input name="d" type="date" required></label>
-<button class="btn" type="submit">Continue to WhatsApp</button>
-</form>
-
-<div id="ok">
-<h2 style="margin-top:0">Almost done, <span id="nm"></span>!</h2>
-<p>Tap the button to send your booking request to us on WhatsApp.</p>
-<a class="btn wa" id="wal" target="_blank" rel="noopener" href="#">Send on WhatsApp</a>
-<p class="note">Our team will contact you on WhatsApp to confirm your booking and service details.</p>
-</div>
-
+<section class="hero"><h1>Home, Bathroom &amp; Deep Cleaning Services in Bengaluru</h1><p>Book professional home, bathroom, kitchen, villa, sofa, carpet and mattress deep cleaning in Bengaluru. View clear prices and request a booking on WhatsApp.</p><div class="row"><a class="btn" href="#book">Book a Cleaning</a><a class="btn wa" href="https://wa.me/919678410694" target="_blank" rel="noopener">WhatsApp Us</a></div><div class="pills"><span>🚿 Bathroom</span><span>🍳 Kitchen</span><span>🏠 Home</span><span>🏡 Villa</span><span>🛋️ Sofa &amp; Carpet</span></div></section>
+<section class="video-wrap" aria-labelledby="carpet-video-title"><h2 id="carpet-video-title" style="margin:4px 0 6px">Professional Carpet Deep Cleaning in Bengaluru</h2><p class="sub">Watch our carpet cleaning service in action. Contact PureNest to book your cleaning.</p><video controls playsinline preload="metadata"><source src="https://res.cloudinary.com/uqxtzlkn/video/upload/purenest_carpet_reel_english.mp4" type="video/mp4">Your browser does not support the video.</video><a class="btn wa" href="https://wa.me/919678410694?text=Hello%20PureNest%2C%20I%20want%20to%20book%20carpet%20cleaning." target="_blank" rel="noopener">Book Carpet Cleaning on WhatsApp</a></section>
+<h2 id="prices">Services &amp; Prices</h2><p class="sub">Pick a category, then tap Book next to what you need.</p><div class="tabs" id="tabs"></div><div id="list"></div><p class="note" style="margin-top:12px">Prices are in ₹. Final price may change after inspection for very large or heavily soiled spaces.</p>
+<section aria-labelledby="service-areas"><h2 id="service-areas">Cleaning Service Areas in Bengaluru</h2><p class="sub">PureNest Deep Cleaning serves customers in selected Bengaluru areas. Check availability for your PIN code before booking.</p><p class="note">Service area PIN codes: 560037, 560087, 560035, 560103, 560017, 560034, 560095, 560102, 560038 and 560099.</p></section>
+<section class="visual-section" aria-labelledby="difference-title"><h2 id="difference-title">See the Difference Yourself</h2><p class="sub">Compare each cleaning area side by side.</p>
+<div class="ba-grid">
+<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Floor before professional cleaning" loading="lazy"><figcaption>BEFORE</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean bright floor after cleaning" loading="lazy"><figcaption>AFTER</figcaption></figure></div><h3>Floor &amp; Tile Cleaning</h3></article>
+<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Bathroom before deep cleaning" loading="lazy"><figcaption>BEFORE</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean bathroom after deep cleaning" loading="lazy"><figcaption>AFTER</figcaption></figure></div><h3>Bathroom Deep Cleaning</h3></article>
+<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4107112/pexels-photo-4107112.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Sofa before upholstery cleaning" loading="lazy"><figcaption>BEFORE</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Fresh clean sofa after upholstery cleaning" loading="lazy"><figcaption>AFTER</figcaption></figure></div><h3>Sofa &amp; Upholstery</h3></article>
+<article class="ba-card"><div class="ba-pair"><figure class="ba-side"><img src="https://images.pexels.com/photos/4239146/pexels-photo-4239146.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Glass and window before cleaning" loading="lazy"><figcaption>BEFORE</figcaption></figure><figure class="ba-side after"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Clean bright glass and office after cleaning" loading="lazy"><figcaption>AFTER</figcaption></figure></div><h3>Glass &amp; Window Cleaning</h3></article>
+</div><p class="gallery-note">Illustrative cleaning photos, not customer job records. Actual results depend on surface condition and cleaning requirements.</p></section>
+<section class="visual-section" aria-labelledby="equipment-title"><h2 id="equipment-title">Our Cleaning Equipment</h2><p class="sub">Professional tools and cleaning supplies selected for different surfaces.</p><div class="equipment-grid">
+<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Professional floor cleaning machine"><b>Floor scrubbing machine</b></article>
+<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Wet cleaning equipment"><b>Wet &amp; dry cleaning tools</b></article>
+<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Hand scrubbing brush"><b>Hand scrubbers &amp; brushes</b></article>
+<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Vacuum cleaning equipment"><b>Vacuum cleaner</b></article>
+<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Microfiber cleaning cloths"><b>Microfibre cloths</b></article>
+<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Cleaning solutions and supplies"><b>Cleaning solutions</b></article>
+</div></section>
+<section class="visual-section" aria-labelledby="need-title"><h2 id="need-title">What We Will Need From You</h2><p class="sub">A few basic things at the property help our team get started smoothly.</p><div class="need-grid"><div class="need-card"><span class="need-icon" aria-hidden="true">🪣</span><b>Bucket &amp; water</b></div><div class="need-card"><span class="need-icon" aria-hidden="true">🔌</span><b>Power point</b></div><div class="need-card"><span class="need-icon" aria-hidden="true">🪜</span><b>Ladder or stool</b></div></div></section>
+<h2>How It Works</h2><div class="steps"><div class="st"><i>1</i><b>Choose a service</b><span>Pick from the price list</span></div><div class="st"><i>2</i><b>Send your details</b><span>Fill the form, it opens WhatsApp</span></div><div class="st"><i>3</i><b>Confirm your slot</b><span>Our team replies on WhatsApp</span></div><div class="st"><i>4</i><b>We clean</b><span>Our team arrives and gets to work</span></div></div>
+<h2 id="book">Book Your Cleaning</h2><p class="sub">Fill this in, then send it to us on WhatsApp. We will confirm your slot.</p>
+<form id="f"><label>Service<select name="s" id="svc" required></select></label><div class="sum" id="sum"></div><label>Your name<input name="n" required autocomplete="name"></label><label>Phone number<input name="p" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit number" autocomplete="tel"></label><label>Full address with area<textarea name="a" rows="2" required></textarea></label><label>Preferred date<input name="d" type="date" required></label><button class="btn" type="submit">Continue to WhatsApp</button></form>
+<div id="ok"><h2 style="margin-top:0">Almost done, <span id="nm"></span>!</h2><p>Tap the button to send your booking request to us on WhatsApp.</p><a class="btn wa" id="wal" target="_blank" rel="noopener" href="#">Send on WhatsApp</a><p class="note">Our team will contact you on WhatsApp to confirm your booking and service details.</p></div>
 <footer>© PureNest Deep Cleaning · Bangalore<br>Call or WhatsApp: <a href="tel:+919678410694" style="color:inherit">96784 10694</a></footer>
-</div>
-<a class="fab" href="https://wa.me/919678410694" target="_blank" rel="noopener">💬 WhatsApp</a>
-
+</div><a class="fab" href="https://wa.me/919678410694" target="_blank" rel="noopener">💬 WhatsApp</a>
 <script>
-var D={
-"Bathroom":[
-["Bathroom Cleaning",[["1 Bathroom",800],["2 Bathrooms",1400],["2 Bathrooms (machine cleaning)",1600]]],
-["Kitchen + Bathroom Combos",[["Vacant: Kitchen & 1 Bathroom",2800],["Vacant: Kitchen, Chimney & Bathroom",3500],["Occupied: Kitchen & 2 Bathrooms",3800],["Occupied: Kitchen, Chimney & 2 Bathrooms",4000],["Vacant: Kitchen, Chimney & 3 Bathrooms",4500],["Kitchen & 4 Bathrooms",4500]]]
-],
-"Home":[
-["Vacant Home Deep Cleaning",[["1 BHK · up to 500 sq ft",4000],["2 BHK · up to 900 sq ft",6000],["3 BHK · up to 1200 sq ft",7000],["4 BHK · up to 1500 sq ft",8500]]],
-["Occupied Home Deep Cleaning",[["1 BHK · up to 500 sq ft",5000],["2 BHK · up to 900 sq ft",7000],["3 BHK · up to 1200 sq ft",8000],["4 BHK · up to 1500 sq ft, single floor",11000]]],
-["Single Room",[["Bedroom (vacant)",1800],["Bedroom (occupied)",2100],["Bedroom + Bathroom",2700]]]
-],
-"Villa":[
-["Vacant Villa Deep Cleaning",[["1000–1500 sq ft · single floor",9000],["1500–2000 sq ft · single floor",12000],["2000–3000 sq ft · single floor",16000]]],
-["Occupied Villa Deep Cleaning",[["1000–1500 sq ft",11500],["1500–2000 sq ft · 3 BHK",15000],["2000–3000 sq ft · 4 BHK",19000]]]
-],
-"Sofa & Carpet":[
-["Mattress Shampooing",[["Single mattress",800],["Queen size mattress",1000],["King size mattress",1200]]],
-["Sofa Shampooing",[["Fabric sofa, per seat (min. 5 seats)",1000],["Leather sofa, per seat (min. 5 seats)",1500],["Cushion, each",50]]],
-["Carpet Shampooing",[["Small carpet",900],["Medium carpet",1200],["Large carpet",1600]]]
-]};
+var D={"Bathroom":[["Bathroom Cleaning",[["1 Bathroom",800],["2 Bathrooms",1400],["2 Bathrooms (machine cleaning)",1600]]],["Kitchen + Bathroom Combos",[["Vacant: Kitchen & 1 Bathroom",2800],["Vacant: Kitchen, Chimney & Bathroom",3500],["Occupied: Kitchen & 2 Bathrooms",3800],["Occupied: Kitchen, Chimney & 2 Bathrooms",4000],["Vacant: Kitchen, Chimney & 3 Bathrooms",4500],["Kitchen & 4 Bathrooms",4500]]]],"Home":[["Vacant Home Deep Cleaning",[["1 BHK · up to 500 sq ft",4000],["2 BHK · up to 900 sq ft",6000],["3 BHK · up to 1200 sq ft",7000],["4 BHK · up to 1500 sq ft",8500]]],["Occupied Home Deep Cleaning",[["1 BHK · up to 500 sq ft",5000],["2 BHK · up to 900 sq ft",7000],["3 BHK · up to 1200 sq ft",8000],["4 BHK · up to 1500 sq ft, single floor",11000]]],["Single Room",[["Bedroom (vacant)",1800],["Bedroom (occupied)",2100],["Bedroom + Bathroom",2700]]]],"Villa":[["Vacant Villa Deep Cleaning",[["1000–1500 sq ft · single floor",9000],["1500–2000 sq ft · single floor",12000],["2000–3000 sq ft · single floor",16000]]],["Occupied Villa Deep Cleaning",[["1000–1500 sq ft",11500],["1500–2000 sq ft · 3 BHK",15000],["2000–3000 sq ft · 4 BHK",19000]]]],"Sofa & Carpet":[["Mattress Shampooing",[["Single mattress",800],["Queen size mattress",1000],["King size mattress",1200]]],["Sofa Shampooing",[["Fabric sofa, per seat (min. 5 seats)",1000],["Leather sofa, per seat (min. 5 seats)",1500],["Cushion, each",50]]],["Carpet Shampooing",[["Small carpet",900],["Medium carpet",1200],["Large carpet",1600]]]]};
 function inr(n){return '₹'+n.toLocaleString('en-IN')}
-var tabs=document.getElementById('tabs'),list=document.getElementById('list'),svc=document.getElementById('svc'),sum=document.getElementById('sum');
-var names=Object.keys(D);
-function show(k){
- Array.prototype.forEach.call(tabs.children,function(b){b.classList.toggle('on',b.textContent===k)});
- list.innerHTML='';
- D[k].forEach(function(g){
-  var box=document.createElement('div');box.className='grp';
-  var h=document.createElement('h3');h.textContent=g[0];box.appendChild(h);
-  g[1].forEach(function(it){
-   var r=document.createElement('div');r.className='it';
-   var n=document.createElement('div');n.className='n';n.textContent=it[0];
-   var p=document.createElement('div');p.className='p';p.textContent=inr(it[1]);
-   var b=document.createElement('button');b.type='button';b.className='btn s';b.textContent='Book';
-   b.onclick=function(){svc.value=g[0]+' - '+it[0];upd();document.getElementById('book').scrollIntoView()};
-   r.appendChild(n);r.appendChild(p);r.appendChild(b);box.appendChild(r);
-  });
-  list.appendChild(box);
- });
-}
-names.forEach(function(k){
- var b=document.createElement('button');b.type='button';b.className='tab';b.textContent=k;b.onclick=function(){show(k)};tabs.appendChild(b);
- var og=document.createElement('optgroup');og.label=k;
- D[k].forEach(function(g){g[1].forEach(function(it){
-  var o=document.createElement('option');o.value=g[0]+' - '+it[0];o.textContent=g[0]+' · '+it[0]+' ('+inr(it[1])+')';o.dataset.p=it[1];og.appendChild(o);
- })});
- svc.appendChild(og);
-});
-function upd(){
- var o=svc.options[svc.selectedIndex];if(!o){return}
- var p=+o.dataset.p;
- sum.style.display='block';
- sum.innerHTML='Service price: <b>'+inr(p)+'</b>';
-}
-svc.addEventListener('change',upd);upd();show(names[0]);
-try{var now=new Date();document.querySelector('[name=d]').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')}catch(e){}
-document.getElementById('f').addEventListener('submit',function(e){
- e.preventDefault();
- var f=e.target,o=svc.options[svc.selectedIndex],p=+o.dataset.p;
- var msg='Hello PureNest Deep Cleaning, I would like to book.\n'+
-  'Service: '+svc.value+'\nPrice: '+inr(p)+'\n'+
-  'Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;
- document.getElementById('nm').textContent=f.n.value;
- document.getElementById('wal').href='https://wa.me/919678410694?text='+encodeURIComponent(msg);
- f.style.display='none';
- var ok=document.getElementById('ok');ok.style.display='block';ok.scrollIntoView({behavior:'smooth'});
-});
+var tabs=document.getElementById('tabs'),list=document.getElementById('list'),svc=document.getElementById('svc'),sum=document.getElementById('sum'),names=Object.keys(D);
+function show(k){Array.prototype.forEach.call(tabs.children,function(b){b.classList.toggle('on',b.textContent===k)});list.innerHTML='';D[k].forEach(function(g){var box=document.createElement('div');box.className='grp';var h=document.createElement('h3');h.textContent=g[0];box.appendChild(h);g[1].forEach(function(it){var r=document.createElement('div');r.className='it';var n=document.createElement('div');n.className='n';n.textContent=it[0];var p=document.createElement('div');p.className='p';p.textContent=inr(it[1]);var b=document.createElement('button');b.type='button';b.className='btn s';b.textContent='Book';b.onclick=function(){svc.value=g[0]+' - '+it[0];upd();document.getElementById('book').scrollIntoView()};r.appendChild(n);r.appendChild(p);r.appendChild(b);box.appendChild(r)});list.appendChild(box)})}
+names.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='tab';b.textContent=k;b.onclick=function(){show(k)};tabs.appendChild(b);var og=document.createElement('optgroup');og.label=k;D[k].forEach(function(g){g[1].forEach(function(it){var o=document.createElement('option');o.value=g[0]+' - '+it[0];o.textContent=g[0]+' · '+it[0]+' ('+inr(it[1])+')';o.dataset.p=it[1];og.appendChild(o)})});svc.appendChild(og)});
+function upd(){var o=svc.options[svc.selectedIndex];if(!o)return;sum.style.display='block';sum.innerHTML='Service price: <b>'+inr(+o.dataset.p)+'</b>'}
+svc.addEventListener('change',upd);upd();show(names[0]);try{var now=new Date();document.querySelector('[name=d]').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')}catch(e){}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,o=svc.options[svc.selectedIndex],p=+o.dataset.p,msg='Hello PureNest Deep Cleaning, I would like to book.\n'+'Service: '+svc.value+'\nPrice: '+inr(p)+'\n'+'Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;document.getElementById('nm').textContent=f.n.value;document.getElementById('wal').href='https://wa.me/919678410694?text='+encodeURIComponent(msg);f.style.display='none';var ok=document.getElementById('ok');ok.style.display='block';ok.scrollIntoView({behavior:'smooth'})});
 </script>
-</body>
-</html>
+</body></html>
