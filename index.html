@@ -77,6 +77,18 @@ form{background:var(--card);border:1px solid var(--line);border-radius:16px;padd
 @media(min-width:620px){.gallery-grid{gap:16px}.gallery-card .service-photo{height:230px}.gallery-title{font-size:15px;padding:12px}}
 @media(max-width:360px){.gallery-grid{gap:8px}.gallery-card .service-photo{height:130px}.gallery-title{font-size:12px;padding:8px}}
 
+
+/* Real equipment photos supplied by PureNest owner */
+.equipment-grid-real{grid-template-columns:repeat(2,minmax(0,1fr))}
+.equipment-grid-real .equipment-photo{width:100%;height:170px;background-image:url('/assets/purenest-equipment-sprite-v2.jpg');background-repeat:no-repeat;background-size:300% 200%;background-color:#fff}
+.equipment-grid-real .equip-floor{background-position:0 0}
+.equipment-grid-real .equip-vacuum{background-position:50% 0}
+.equipment-grid-real .equip-attachments{background-position:100% 0}
+.equipment-grid-real .equip-cloths{background-position:0 100%}
+.equipment-grid-real .equip-brushes{background-position:50% 100%}
+.equipment-grid-real .equipment-card b{min-height:48px}
+@media(min-width:620px){.equipment-grid-real{grid-template-columns:repeat(3,minmax(0,1fr))}.equipment-grid-real .equipment-photo{height:190px}}
+
 </style>
 </head>
 <body>
@@ -96,14 +108,17 @@ form{background:var(--card);border:1px solid var(--line);border-radius:16px;padd
 </div>
 <p class="gallery-disclaimer">Service preview photos only. These are not customer before-and-after results.</p>
 </section>
-<section class="visual-section" aria-labelledby="equipment-title"><h2 id="equipment-title">Our Cleaning Equipment</h2><p class="sub">Professional tools and cleaning supplies selected for different surfaces.</p><div class="equipment-grid">
-<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Professional floor cleaning machine"><b>Floor scrubbing machine</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4239031/pexels-photo-4239031.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Wet cleaning equipment"><b>Wet &amp; dry cleaning tools</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="Hand scrubbing brush"><b>Hand scrubbers &amp; brushes</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Vacuum cleaning equipment"><b>Vacuum cleaner</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Microfiber cleaning cloths"><b>Microfibre cloths</b></article>
-<article class="equipment-card"><img loading="lazy" src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Cleaning solutions and supplies"><b>Cleaning solutions</b></article>
-</div></section>
+<section class="visual-section" aria-labelledby="equipment-title">
+<h2 id="equipment-title">Our Cleaning Equipment</h2>
+<p class="sub">The professional machines and tools used by our cleaning team.</p>
+<div class="equipment-grid equipment-grid-real">
+<article class="equipment-card"><div class="equipment-photo equip-floor" role="img" aria-label="Floor scrubbing machine"></div><b>Floor Scrubbing Machine</b></article>
+<article class="equipment-card"><div class="equipment-photo equip-vacuum" role="img" aria-label="Dry and wet vacuum cleaner"></div><b>Dry &amp; Wet Vacuum Cleaner</b></article>
+<article class="equipment-card"><div class="equipment-photo equip-attachments" role="img" aria-label="Different vacuum cleaner attachments"></div><b>Different Types of Attachments</b></article>
+<article class="equipment-card"><div class="equipment-photo equip-cloths" role="img" aria-label="Microfibre cleaning cloths"></div><b>Microfibre Cloths</b></article>
+<article class="equipment-card"><div class="equipment-photo equip-brushes" role="img" aria-label="Grout cleaning brushes"></div><b>Grout Brushes</b></article>
+</div>
+</section>
 <section class="visual-section" aria-labelledby="need-title"><h2 id="need-title">What We Will Need From You</h2><p class="sub">A few basic things at the property help our team get started smoothly.</p><div class="need-grid"><div class="need-card"><span class="need-icon" aria-hidden="true">🪣</span><b>Bucket &amp; water</b></div><div class="need-card"><span class="need-icon" aria-hidden="true">🔌</span><b>Power point</b></div><div class="need-card"><span class="need-icon" aria-hidden="true">🪜</span><b>Ladder or stool</b></div></div></section>
 
 
