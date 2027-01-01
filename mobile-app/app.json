@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "PureNest",
+    "slug": "purenest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "purenest",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.purenest.deepcleaning"
+    },
+    "android": {
+      "package": "in.purenest.deepcleaning"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
