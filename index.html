@@ -89,9 +89,24 @@ form{background:var(--card);border:1px solid var(--line);border-radius:16px;padd
 .equipment-grid-real .equipment-card b{min-height:48px}
 @media(min-width:620px){.equipment-grid-real{grid-template-columns:repeat(3,minmax(0,1fr))}.equipment-grid-real .equipment-photo{height:190px}}
 
+
+/* New Year 5% offer popup */
+.ny-overlay{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,13,14,.78);backdrop-filter:blur(7px)}
+.ny-overlay.show{display:flex}
+.ny-modal{position:relative;width:min(100%,420px);overflow:hidden;border:1px solid #4ad9ca;border-radius:25px;background:linear-gradient(145deg,#102b2d,#071819 72%);color:#effffd;text-align:center;padding:30px 24px 25px;box-shadow:0 24px 80px #0009}
+.ny-modal:before{content:"";position:absolute;width:240px;height:240px;left:50%;top:-170px;transform:translateX(-50%);border-radius:50%;background:#35d0c0;filter:blur(65px);opacity:.35;pointer-events:none}
+.ny-close{position:absolute;right:13px;top:12px;width:36px;height:36px;border:1px solid #ffffff35;border-radius:50%;background:#ffffff12;color:#fff;font-size:23px;cursor:pointer}
+.ny-kicker{display:inline-block;border:1px solid #56dccc66;border-radius:30px;padding:6px 13px;color:#7ceadd;font-size:12px;font-weight:800;letter-spacing:1.4px}
+.ny-modal h2{font-size:clamp(27px,7vw,36px);line-height:1.12;margin:18px 0 8px;color:#fff}
+.ny-percent{font-size:clamp(64px,17vw,82px);font-weight:950;line-height:1.05;letter-spacing:-4px;color:#4be0d0;text-shadow:0 5px 25px #27bca855;margin:10px 0}
+.ny-modal p{color:#c0d8d5;font-size:15px;margin:8px 0 18px}
+.ny-code{display:inline-block;margin:4px 0 18px;padding:9px 16px;border:1px dashed #71e4d8;border-radius:10px;background:#ffffff0d;color:#fff;font-size:16px;font-weight:850;letter-spacing:2px}
+.ny-cta{display:block;width:100%;border:0;border-radius:13px;padding:15px 18px;background:#43d4c4;color:#062321;font-size:16px;font-weight:900;cursor:pointer}
+.ny-foot{font-size:11px!important;color:#8ba9a6!important;margin:13px 0 0!important}
 </style>
 </head>
 <body>
+<div class="ny-overlay" id="nyOffer" role="dialog" aria-modal="true" aria-labelledby="nyTitle"><div class="ny-modal"><button class="ny-close" id="nyClose" type="button" aria-label="Close offer">×</button><span class="ny-kicker">PURENEST DEEP CLEANING</span><h2 id="nyTitle">Happy New Year 2027!</h2><div class="ny-percent">5% OFF</div><p>Start the New Year with a fresher, cleaner home.</p><div>Use offer code</div><div class="ny-code">NEWYEAR5</div><button class="ny-cta" id="nyClaim" type="button">Claim Your 5% Discount</button><p class="ny-foot">Offer applies to cleaning bookings. Mention the code on WhatsApp.</p></div></div>
 <nav><div class="w"><b style="display:flex;align-items:center;gap:8px"><img src="/assets/purenest-logo.svg" alt="PureNest logo" width="46" height="46" style="border-radius:50%">PureNest Deep Cleaning</b><a class="btn s" href="#book">Book Now</a></div></nav>
 <div class="w">
 <section class="hero"><h1>Home, Bathroom &amp; Deep Cleaning Services in Bengaluru</h1><p>Book professional home, bathroom, kitchen, villa, sofa, carpet and mattress deep cleaning in Bengaluru. View clear prices and request a booking on WhatsApp.</p><div class="row"><a class="btn" href="#book">Book a Cleaning</a><a class="btn wa" href="https://wa.me/919678410694" target="_blank" rel="noopener">WhatsApp Us</a></div><div class="pills"><span>🚿 Bathroom</span><span>🍳 Kitchen</span><span>🏠 Home</span><span>🏡 Villa</span><span>🛋️ Sofa &amp; Carpet</span></div></section>
@@ -152,8 +167,15 @@ function inr(n){return '₹'+n.toLocaleString('en-IN')}
 var tabs=document.getElementById('tabs'),list=document.getElementById('list'),svc=document.getElementById('svc'),sum=document.getElementById('sum'),names=Object.keys(D);
 function show(k){Array.prototype.forEach.call(tabs.children,function(b){b.classList.toggle('on',b.textContent===k)});list.innerHTML='';D[k].forEach(function(g){var box=document.createElement('div');box.className='grp';var h=document.createElement('h3');h.textContent=g[0];box.appendChild(h);g[1].forEach(function(it){var r=document.createElement('div');r.className='it';var n=document.createElement('div');n.className='n';n.textContent=it[0];var p=document.createElement('div');p.className='p';p.textContent=inr(it[1]);var b=document.createElement('button');b.type='button';b.className='btn s';b.textContent='Book';b.onclick=function(){svc.value=g[0]+' - '+it[0];upd();document.getElementById('book').scrollIntoView()};r.appendChild(n);r.appendChild(p);r.appendChild(b);box.appendChild(r)});list.appendChild(box)})}
 names.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='tab';b.textContent=k;b.onclick=function(){show(k)};tabs.appendChild(b);var og=document.createElement('optgroup');og.label=k;D[k].forEach(function(g){g[1].forEach(function(it){var o=document.createElement('option');o.value=g[0]+' - '+it[0];o.textContent=g[0]+' · '+it[0]+' ('+inr(it[1])+')';o.dataset.p=it[1];og.appendChild(o)})});svc.appendChild(og)});
-function upd(){var o=svc.options[svc.selectedIndex];if(!o)return;sum.style.display='block';sum.innerHTML='Service price: <b>'+inr(+o.dataset.p)+'</b>'}
-svc.addEventListener('change',upd);upd();show(names[0]);try{var now=new Date();document.querySelector('[name=d]').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')}catch(e){}
-document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,o=svc.options[svc.selectedIndex],p=+o.dataset.p,msg='Hello PureNest Deep Cleaning, I would like to book.\n'+'Service: '+svc.value+'\nPrice: '+inr(p)+'\n'+'Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;document.getElementById('nm').textContent=f.n.value;document.getElementById('wal').href='https://wa.me/919678410694?text='+encodeURIComponent(msg);f.style.display='none';var ok=document.getElementById('ok');ok.style.display='block';ok.scrollIntoView({behavior:'smooth'})});
+function upd(){var o=svc.options[svc.selectedIndex];if(!o)return;var base=+o.dataset.p,discount=Math.round(base*.05),finalPrice=base-discount;sum.style.display='block';sum.innerHTML='Regular price: <s>'+inr(base)+'</s><br>New Year discount (5%): <b style="color:var(--accent)">-'+inr(discount)+'</b><br>Offer price: <strong>'+inr(finalPrice)+'</strong>'}
+svc.addEventListener('change',upd);upd();show(names[0]);
+var ny=document.getElementById('nyOffer');
+function closeNy(){ny.classList.remove('show')}
+document.getElementById('nyClose').addEventListener('click',closeNy);
+document.getElementById('nyClaim').addEventListener('click',function(){closeNy();document.getElementById('book').scrollIntoView({behavior:'smooth'});});
+ny.addEventListener('click',function(e){if(e.target===ny)closeNy()});
+try{if(!sessionStorage.getItem('purenestNewYearOfferSeen')){setTimeout(function(){ny.classList.add('show');sessionStorage.setItem('purenestNewYearOfferSeen','1')},850)}}catch(e){setTimeout(function(){ny.classList.add('show')},850)}
+try{var now=new Date();document.querySelector('[name=d]').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')}catch(e){}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,o=svc.options[svc.selectedIndex],p=+o.dataset.p,discount=Math.round(p*.05),finalPrice=p-discount,msg='Hello PureNest Deep Cleaning, I would like to book with the New Year offer.\n'+'Service: '+svc.value+'\nRegular price: '+inr(p)+'\nNew Year discount (5%): -'+inr(discount)+'\nOffer price: '+inr(finalPrice)+'\nOffer code: NEWYEAR5\n'+'Name: '+f.n.value+'\nPhone: '+f.p.value+'\nAddress: '+f.a.value+'\nDate: '+f.d.value;document.getElementById('nm').textContent=f.n.value;document.getElementById('wal').href='https://wa.me/919678410694?text='+encodeURIComponent(msg);f.style.display='none';var ok=document.getElementById('ok');ok.style.display='block';ok.scrollIntoView({behavior:'smooth'})});
 </script>
 </body></html>
